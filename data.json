@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 18:33 HKT",
+  "updated_at": "2026-12-05 01:17 HKT",
   "universe_size": 668,
   "history": [
     {
@@ -1161,108 +1161,25 @@
     },
     {
       "Date": "2026-12-03",
-      "Active_Stocks": 571,
+      "Active_Stocks": 566,
       "Up_4pct": 25,
       "Down_4pct": 6,
-      "Up_4pct_Pct": 4.38,
-      "Down_4pct_Pct": 1.05,
+      "Up_4pct_Pct": 4.42,
+      "Down_4pct_Pct": 1.06,
       "Ratio_5D": 8.18,
       "Up_25pct_25D": 13,
       "Down_25pct_25D": 28,
-      "Pct_Above_40SMA": 26.1,
+      "Pct_Above_40SMA": 26.3,
       "Regime": "Choppy"
     }
   ],
   "candidates": {
-    "breakouts": [
-      {
-        "ticker": "6855.HK",
-        "name": "亚盛医药",
-        "close": 33.76,
-        "change_pct": 10.69,
-        "vol_ratio": 1.8,
-        "close_pos": 96.0,
-        "metric_label": "偏離20MA +22.7%"
-      }
-    ],
-    "reversals": [
-      {
-        "ticker": "0100.HK",
-        "name": "MINIMAX-W",
-        "close": 132.6,
-        "change_pct": 19.14,
-        "vol_ratio": 2.49,
-        "close_pos": 81.0,
-        "metric_label": "前15日回調 -38.8%"
-      },
-      {
-        "ticker": "2595.HK",
-        "name": "劲方医药-B",
-        "close": 20.32,
-        "change_pct": 14.93,
-        "vol_ratio": 1.84,
-        "close_pos": 87.0,
-        "metric_label": "前15日回調 -27.3%"
-      },
-      {
-        "ticker": "3858.HK",
-        "name": "佳鑫国际资源",
-        "close": 35.2,
-        "change_pct": 7.25,
-        "vol_ratio": 1.75,
-        "close_pos": 90.0,
-        "metric_label": "前15日回調 -15.1%"
-      },
-      {
-        "ticker": "2245.HK",
-        "name": "力勤资源",
-        "close": 17.86,
-        "change_pct": 5.99,
-        "vol_ratio": 2.26,
-        "close_pos": 98.0,
-        "metric_label": "前15日回調 -13.1%"
-      },
-      {
-        "ticker": "1672.HK",
-        "name": "歌礼制药-B",
-        "close": 3.95,
-        "change_pct": 5.33,
-        "vol_ratio": 1.29,
-        "close_pos": 63.0,
-        "metric_label": "前15日回調 -26.1%"
-      },
-      {
-        "ticker": "3678.HK",
-        "name": "弘业期货",
-        "close": 1.76,
-        "change_pct": 4.13,
-        "vol_ratio": 1.3,
-        "close_pos": 65.0,
-        "metric_label": "前15日回調 -11.9%"
-      },
-      {
-        "ticker": "3330.HK",
-        "name": "灵宝黄金",
-        "close": 14.74,
-        "change_pct": 3.29,
-        "vol_ratio": 1.22,
-        "close_pos": 70.0,
-        "metric_label": "前15日回調 -17.0%"
-      },
-      {
-        "ticker": "2513.HK",
-        "name": "智谱",
-        "close": 353.0,
-        "change_pct": 3.04,
-        "vol_ratio": 1.34,
-        "close_pos": 69.0,
-        "metric_label": "前15日回調 -31.4%"
-      }
-    ]
+    "breakouts": [],
+    "reversals": []
   },
   "insights": {
     "ratio_5d_diff": 0.89,
     "alerts": [],
-    "summary_text": "📊 港股通 Market Monitor (2026-12-03)\n狀態：🟡 震盪轉折（減倉並收緊止損）\n\n📌 當日廣度快照（活躍 571 / 總池 668 隻）\n• 單日升 4%+：🟢 25 隻 (4.4%)\n• 單日跌 4%+：🔴 6 隻 (1.1%)\n• 5 日動能比率：8.18 (▲0.89)\n• 25 日強/弱股：13 vs 28（淨差 -15）\n• 站上 40 日均線：26.1%\n\n📈 近 5 日廣度趨勢\nDate   +4%  -4%  Ratio  25D(+/-)\n--------------------------------\n11-27  269    5   3.12     11/55\n11-30   86    7   3.58     13/31\n12-01   20   13   3.60     15/32\n12-02   17   20   7.29     12/40\n12-03   25    6   8.18     13/28\n\n🚀 放量突破（共 1 隻）\n• 6855.HK 亚盛医药｜$33.76 (+10.7%｜量比1.8x)\n\n🔄 超跌反轉（共 8 隻）\n• 0100.HK MINIMAX-W｜$132.60 (+19.1%｜量比2.5x)\n• 2595.HK 劲方医药-B｜$20.32 (+14.9%｜量比1.8x)\n• 3858.HK 佳鑫国际资源｜$35.20 (+7.2%｜量比1.8x)\n• 2245.HK 力勤资源｜$17.86 (+6.0%｜量比2.3x)\n• 1672.HK 歌礼制药-B｜$3.95 (+5.3%｜量比1.3x)\n  ...其餘 3 隻請見下方完整表格"
+    "summary_text": "📊 港股通 Market Monitor (2026-12-03)\n狀態：🟡 震盪轉折（減倉並收緊止損）\n\n📌 當日廣度快照（活躍 566 / 總池 668 隻）\n• 單日升 4%+：🟢 25 隻 (4.4%)\n• 單日跌 4%+：🔴 6 隻 (1.1%)\n• 5 日動能比率：8.18 (▲0.89)\n• 25 日強/弱股：13 vs 28（淨差 -15）\n• 站上 40 日均線：26.3%\n\n📈 近 5 日廣度趨勢\nDate   +4%  -4%  Ratio  25D(+/-)\n--------------------------------\n11-27  269    5   3.12     11/55\n11-30   86    7   3.58     13/31\n12-01   20   13   3.60     15/32\n12-02   17   20   7.29     12/40\n12-03   25    6   8.18     13/28\n\n🚀 放量突破（共 0 隻）\n• 今日無符合條件標的\n\n🔄 超跌反轉（共 0 隻）\n• 今日無符合條件標的"
   }
 }
