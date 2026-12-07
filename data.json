@@ -1,33 +1,7 @@
 {
-  "updated_at": "2026-12-05 01:17 HKT",
+  "updated_at": "2026-12-08 06:03 HKT",
   "universe_size": 668,
   "history": [
-    {
-      "Date": "2026-07-29",
-      "Active_Stocks": 585,
-      "Up_4pct": 81,
-      "Down_4pct": 19,
-      "Up_4pct_Pct": 13.85,
-      "Down_4pct_Pct": 3.25,
-      "Ratio_5D": 1.16,
-      "Up_25pct_25D": 34,
-      "Down_25pct_25D": 58,
-      "Pct_Above_40SMA": 59.1,
-      "Regime": "Choppy"
-    },
-    {
-      "Date": "2026-07-30",
-      "Active_Stocks": 583,
-      "Up_4pct": 20,
-      "Down_4pct": 39,
-      "Up_4pct_Pct": 3.43,
-      "Down_4pct_Pct": 6.69,
-      "Ratio_5D": 0.87,
-      "Up_25pct_25D": 34,
-      "Down_25pct_25D": 60,
-      "Pct_Above_40SMA": 58.5,
-      "Regime": "Correction"
-    },
     {
       "Date": "2026-07-31",
       "Active_Stocks": 586,
@@ -192,7 +166,7 @@
       "Up_4pct_Pct": 5.57,
       "Down_4pct_Pct": 6.09,
       "Ratio_5D": 1.87,
-      "Up_25pct_25D": 44,
+      "Up_25pct_25D": 43,
       "Down_25pct_25D": 9,
       "Pct_Above_40SMA": 55.5,
       "Regime": "Choppy"
@@ -1171,15 +1145,151 @@
       "Down_25pct_25D": 28,
       "Pct_Above_40SMA": 26.3,
       "Regime": "Choppy"
+    },
+    {
+      "Date": "2026-12-04",
+      "Active_Stocks": 581,
+      "Up_4pct": 7,
+      "Down_4pct": 110,
+      "Up_4pct_Pct": 1.2,
+      "Down_4pct_Pct": 18.93,
+      "Ratio_5D": 0.99,
+      "Up_25pct_25D": 15,
+      "Down_25pct_25D": 29,
+      "Pct_Above_40SMA": 21.3,
+      "Regime": "Correction"
+    },
+    {
+      "Date": "2026-12-07",
+      "Active_Stocks": 571,
+      "Up_4pct": 32,
+      "Down_4pct": 12,
+      "Up_4pct_Pct": 5.6,
+      "Down_4pct_Pct": 2.1,
+      "Ratio_5D": 0.63,
+      "Up_25pct_25D": 7,
+      "Down_25pct_25D": 34,
+      "Pct_Above_40SMA": 24.7,
+      "Regime": "Correction"
     }
   ],
   "candidates": {
-    "breakouts": [],
-    "reversals": []
+    "breakouts": [
+      {
+        "ticker": "0291.HK",
+        "name": "华润啤酒",
+        "close": 22.36,
+        "change_pct": 5.87,
+        "vol_ratio": 2.8,
+        "close_pos": 91.0,
+        "metric_label": "偏離20MA +6.5%"
+      }
+    ],
+    "reversals": [
+      {
+        "ticker": "6055.HK",
+        "name": "中烟香港",
+        "close": 26.14,
+        "change_pct": 12.87,
+        "vol_ratio": 3.95,
+        "close_pos": 98.0,
+        "metric_label": "前15日回調 -16.3%"
+      },
+      {
+        "ticker": "1318.HK",
+        "name": "毛戈平",
+        "close": 50.55,
+        "change_pct": 10.23,
+        "vol_ratio": 1.81,
+        "close_pos": 97.0,
+        "metric_label": "前15日回調 -17.5%"
+      },
+      {
+        "ticker": "2145.HK",
+        "name": "上美股份",
+        "close": 21.34,
+        "change_pct": 8.93,
+        "vol_ratio": 1.48,
+        "close_pos": 96.0,
+        "metric_label": "前15日回調 -19.0%"
+      },
+      {
+        "ticker": "3330.HK",
+        "name": "灵宝黄金",
+        "close": 15.1,
+        "change_pct": 8.17,
+        "vol_ratio": 1.46,
+        "close_pos": 84.0,
+        "metric_label": "前15日回調 -10.2%"
+      },
+      {
+        "ticker": "9858.HK",
+        "name": "优然牧业",
+        "close": 3.97,
+        "change_pct": 7.14,
+        "vol_ratio": 1.71,
+        "close_pos": 95.0,
+        "metric_label": "前15日回調 -13.5%"
+      },
+      {
+        "ticker": "0881.HK",
+        "name": "中升控股",
+        "close": 1.5,
+        "change_pct": 6.74,
+        "vol_ratio": 2.49,
+        "close_pos": 63.0,
+        "metric_label": "前15日回調 -27.3%"
+      },
+      {
+        "ticker": "6969.HK",
+        "name": "思摩尔国际",
+        "close": 7.2,
+        "change_pct": 6.04,
+        "vol_ratio": 1.86,
+        "close_pos": 78.0,
+        "metric_label": "前15日回調 -15.0%"
+      },
+      {
+        "ticker": "6862.HK",
+        "name": "海底捞",
+        "close": 9.9,
+        "change_pct": 5.38,
+        "vol_ratio": 1.43,
+        "close_pos": 86.0,
+        "metric_label": "前15日回調 -11.9%"
+      },
+      {
+        "ticker": "2589.HK",
+        "name": "沪上阿姨",
+        "close": 53.8,
+        "change_pct": 4.98,
+        "vol_ratio": 1.62,
+        "close_pos": 78.0,
+        "metric_label": "前15日回調 -14.4%"
+      },
+      {
+        "ticker": "2689.HK",
+        "name": "玖龙纸业",
+        "close": 3.99,
+        "change_pct": 4.59,
+        "vol_ratio": 1.62,
+        "close_pos": 84.0,
+        "metric_label": "前15日回調 -11.2%"
+      },
+      {
+        "ticker": "0670.HK",
+        "name": "中国东方航空股份",
+        "close": 2.35,
+        "change_pct": 3.08,
+        "vol_ratio": 1.3,
+        "close_pos": 66.0,
+        "metric_label": "前15日回調 -10.3%"
+      }
+    ]
   },
   "insights": {
-    "ratio_5d_diff": 0.89,
+    "ratio_5d_diff": -0.36,
     "alerts": [],
-    "summary_text": "📊 港股通 Market Monitor (2026-12-03)\n狀態：🟡 震盪轉折（減倉並收緊止損）\n\n📌 當日廣度快照（活躍 566 / 總池 668 隻）\n• 單日升 4%+：🟢 25 隻 (4.4%)\n• 單日跌 4%+：🔴 6 隻 (1.1%)\n• 5 日動能比率：8.18 (▲0.89)\n• 25 日強/弱股：13 vs 28（淨差 -15）\n• 站上 40 日均線：26.3%\n\n📈 近 5 日廣度趨勢\nDate   +4%  -4%  Ratio  25D(+/-)\n--------------------------------\n11-27  269    5   3.12     11/55\n11-30   86    7   3.58     13/31\n12-01   20   13   3.60     15/32\n12-02   17   20   7.29     12/40\n12-03   25    6   8.18     13/28\n\n🚀 放量突破（共 0 隻）\n• 今日無符合條件標的\n\n🔄 超跌反轉（共 0 隻）\n• 今日無符合條件標的"
+    "summary_text": "📊 港股通 Market Monitor (2026-12-07)\n狀態：🔴 調整／偏空（防守為主，做多僅限反轉）\n\n📌 當日廣度快照（活躍 571 / 總池 668 隻）\n• 單日升 4%+：🟢 32 隻 (5.6%)\n• 單日跌 4%+：🔴 12 隻 (2.1%)\n• 5 日動能比率：0.63 (▼0.36)\n• 25 日強/弱股：7 vs 34（淨差 -27）\n• 站上 40 日均線：24.7%\n\n📈 近 5 日廣度趨勢\nDate   +4%  -4%  Ratio  25D(+/-)\n--------------------------------\n12-01   20   13   3.60     15/32\n12-02   17   20   7.29     12/40\n12-03   25    6   8.18     13/28\n12-04    7  110   0.99     15/29\n12-07   32   12   0.63      7/34\n\n🎯 超跌反轉（調整期優先｜共 11 隻）\n• 6055.HK 中烟香港｜$26.14 (+12.9%｜量比4.0x)\n• 1318.HK 毛戈平｜$50.55 (+10.2%｜量比1.8x)\n• 2145.HK 上美股份｜$21.34 (+8.9%｜量比1.5x)\n• 3330.HK 灵宝黄金｜$15.10 (+8.2%｜量比1.5x)\n• 9858.HK 优然牧业｜$3.97 (+7.1%｜量比1.7x)\n• 0881.HK 中升控股｜$1.50 (+6.7%｜量比2.5x)\n• 6969.HK 思摩尔国际｜$7.20 (+6.0%｜量比1.9x)\n• 6862.HK 海底捞｜$9.90 (+5.4%｜量比1.4x)\n  ...其餘 3 隻請見下方完整表格\n\n🚀 放量突破（調整期慎追｜共 1 隻）\n• 0291.HK 华润啤酒｜$22.36 (+5.9%｜量比2.8x)"
   }
 }
