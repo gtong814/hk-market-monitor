@@ -1,33 +1,7 @@
 {
-  "updated_at": "2026-12-10 07:39 HKT",
+  "updated_at": "2026-12-11 09:51 HKT",
   "universe_size": 668,
   "history": [
-    {
-      "Date": "2026-08-04",
-      "Active_Stocks": 589,
-      "Up_4pct": 67,
-      "Down_4pct": 5,
-      "Up_4pct_Pct": 11.38,
-      "Down_4pct_Pct": 0.85,
-      "Ratio_5D": 3.83,
-      "Up_25pct_25D": 38,
-      "Down_25pct_25D": 48,
-      "Pct_Above_40SMA": 63.0,
-      "Regime": "Choppy"
-    },
-    {
-      "Date": "2026-08-05",
-      "Active_Stocks": 594,
-      "Up_4pct": 81,
-      "Down_4pct": 3,
-      "Up_4pct_Pct": 13.64,
-      "Down_4pct_Pct": 0.51,
-      "Ratio_5D": 4.85,
-      "Up_25pct_25D": 55,
-      "Down_25pct_25D": 44,
-      "Pct_Above_40SMA": 68.9,
-      "Regime": "Bullish"
-    },
     {
       "Date": "2026-08-06",
       "Active_Stocks": 575,
@@ -140,7 +114,7 @@
       "Up_4pct_Pct": 5.57,
       "Down_4pct_Pct": 6.09,
       "Ratio_5D": 1.87,
-      "Up_25pct_25D": 44,
+      "Up_25pct_25D": 43,
       "Down_25pct_25D": 9,
       "Pct_Above_40SMA": 55.5,
       "Regime": "Choppy"
@@ -1161,54 +1135,56 @@
     },
     {
       "Date": "2026-12-09",
-      "Active_Stocks": 558,
+      "Active_Stocks": 552,
       "Up_4pct": 11,
       "Down_4pct": 26,
-      "Up_4pct_Pct": 1.97,
-      "Down_4pct_Pct": 4.66,
+      "Up_4pct_Pct": 1.99,
+      "Down_4pct_Pct": 4.71,
       "Ratio_5D": 0.7,
       "Up_25pct_25D": 4,
       "Down_25pct_25D": 51,
-      "Pct_Above_40SMA": 28.0,
+      "Pct_Above_40SMA": 28.3,
       "Regime": "Correction"
+    },
+    {
+      "Date": "2026-12-10",
+      "Active_Stocks": 558,
+      "Up_4pct": 36,
+      "Down_4pct": 8,
+      "Up_4pct_Pct": 6.45,
+      "Down_4pct_Pct": 1.43,
+      "Ratio_5D": 0.76,
+      "Up_25pct_25D": 5,
+      "Down_25pct_25D": 59,
+      "Pct_Above_40SMA": 31.9,
+      "Regime": "Correction"
+    },
+    {
+      "Date": "2026-12-11",
+      "Active_Stocks": 196,
+      "Up_4pct": 1,
+      "Down_4pct": 0,
+      "Up_4pct_Pct": 0.51,
+      "Down_4pct_Pct": 0.0,
+      "Ratio_5D": 2.11,
+      "Up_25pct_25D": 2,
+      "Down_25pct_25D": 17,
+      "Pct_Above_40SMA": 25.0,
+      "Regime": "Choppy"
     }
   ],
   "candidates": {
-    "breakouts": [
-      {
-        "ticker": "2039.HK",
-        "name": "中集集团",
-        "close": 8.33,
-        "change_pct": 4.45,
-        "vol_ratio": 2.0,
-        "close_pos": 89.0,
-        "metric_label": "偏離20MA +11.7%"
-      }
-    ],
-    "reversals": [
-      {
-        "ticker": "3355.HK",
-        "name": "飞速创新",
-        "close": 34.36,
-        "change_pct": 13.85,
-        "vol_ratio": 6.06,
-        "close_pos": 85.0,
-        "metric_label": "前15日回調 -12.8%"
-      },
-      {
-        "ticker": "2661.HK",
-        "name": "轻松健康",
-        "close": 2.72,
-        "change_pct": 7.3,
-        "vol_ratio": 2.18,
-        "close_pos": 75.0,
-        "metric_label": "前15日回調 -16.1%"
-      }
-    ]
+    "breakouts": [],
+    "reversals": []
   },
   "insights": {
-    "ratio_5d_diff": -0.06,
-    "alerts": [],
-    "summary_text": "📊 港股通 Market Monitor (2026-12-09)\n狀態：🔴 調整／偏空（防守為主，做多僅限反轉）\n\n📌 當日廣度快照（活躍 558 / 總池 668 隻）\n• 單日升 4%+：🟢 11 隻 (2.0%)\n• 單日跌 4%+：🔴 26 隻 (4.7%)\n• 5 日動能比率：0.70 (▼0.06)\n• 25 日強/弱股：4 vs 51（淨差 -47）\n• 站上 40 日均線：28.0%\n\n📈 近 5 日廣度趨勢\nDate   +4%  -4%  Ratio  25D(+/-)\n--------------------------------\n12-03   25    6   8.12     12/28\n12-04    7  108   1.00     15/29\n12-07   32   12   0.64      7/34\n12-08   38   10   0.76     10/29\n12-09   11   26   0.70      4/51\n\n🎯 超跌反轉（調整期優先｜共 2 隻）\n• 3355.HK 飞速创新｜$34.36 (+13.8%｜量比6.1x)\n• 2661.HK 轻松健康｜$2.72 (+7.3%｜量比2.2x)\n\n🚀 放量突破（調整期慎追｜共 1 隻）\n• 2039.HK 中集集团｜$8.33 (+4.5%｜量比2.0x)"
+    "ratio_5d_diff": 1.35,
+    "alerts": [
+      {
+        "level": "success",
+        "text": "5 日動能比率重新站上 2.0，買盤動能轉強"
+      }
+    ],
+    "summary_text": "📊 港股通 Market Monitor (2026-12-11)\n狀態：🟡 震盪轉折（減倉並收緊止損）\n\n📌 當日廣度快照（活躍 196 / 總池 668 隻）\n• 單日升 4%+：🟢 1 隻 (0.5%)\n• 單日跌 4%+：🔴 0 隻 (0.0%)\n• 5 日動能比率：2.11 (▲1.35)\n• 25 日強/弱股：2 vs 17（淨差 -15）\n• 站上 40 日均線：25.0%\n\n📈 近 5 日廣度趨勢\nDate   +4%  -4%  Ratio  25D(+/-)\n--------------------------------\n12-07   32   12   0.64      7/34\n12-08   38   10   0.76     10/29\n12-09   11   26   0.70      4/51\n12-10   36    8   0.76      5/59\n12-11    1    0   2.11      2/17\n\n⚠️ 市況提示\n• 5 日動能比率重新站上 2.0，買盤動能轉強\n\n🚀 放量突破（共 0 隻）\n• 今日無符合條件標的\n\n🔄 超跌反轉（共 0 隻）\n• 今日無符合條件標的"
   }
 }
