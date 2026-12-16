@@ -1,20 +1,7 @@
 {
-  "updated_at": "2026-12-15 13:31 HKT",
+  "updated_at": "2026-12-16 11:53 HKT",
   "universe_size": 668,
   "history": [
-    {
-      "Date": "2026-08-10",
-      "Active_Stocks": 583,
-      "Up_4pct": 68,
-      "Down_4pct": 13,
-      "Up_4pct_Pct": 11.66,
-      "Down_4pct_Pct": 2.23,
-      "Ratio_5D": 5.74,
-      "Up_25pct_25D": 40,
-      "Down_25pct_25D": 21,
-      "Pct_Above_40SMA": 68.1,
-      "Regime": "Bullish"
-    },
     {
       "Date": "2026-08-11",
       "Active_Stocks": 580,
@@ -88,7 +75,7 @@
       "Up_4pct_Pct": 5.57,
       "Down_4pct_Pct": 6.09,
       "Ratio_5D": 1.87,
-      "Up_25pct_25D": 43,
+      "Up_25pct_25D": 44,
       "Down_25pct_25D": 9,
       "Pct_Above_40SMA": 55.5,
       "Regime": "Choppy"
@@ -1161,35 +1148,58 @@
     },
     {
       "Date": "2026-12-15",
-      "Active_Stocks": 500,
-      "Up_4pct": 8,
-      "Down_4pct": 2,
-      "Up_4pct_Pct": 1.6,
-      "Down_4pct_Pct": 0.4,
-      "Ratio_5D": 2.35,
-      "Up_25pct_25D": 6,
-      "Down_25pct_25D": 39,
-      "Pct_Above_40SMA": 39.6,
+      "Active_Stocks": 554,
+      "Up_4pct": 14,
+      "Down_4pct": 10,
+      "Up_4pct_Pct": 2.53,
+      "Down_4pct_Pct": 1.81,
+      "Ratio_5D": 2.16,
+      "Up_25pct_25D": 7,
+      "Down_25pct_25D": 44,
+      "Pct_Above_40SMA": 39.7,
+      "Regime": "Choppy"
+    },
+    {
+      "Date": "2026-12-16",
+      "Active_Stocks": 478,
+      "Up_4pct": 10,
+      "Down_4pct": 4,
+      "Up_4pct_Pct": 2.09,
+      "Down_4pct_Pct": 0.84,
+      "Ratio_5D": 3.17,
+      "Up_25pct_25D": 3,
+      "Down_25pct_25D": 41,
+      "Pct_Above_40SMA": 37.2,
       "Regime": "Choppy"
     }
   ],
   "candidates": {
-    "breakouts": [],
+    "breakouts": [
+      {
+        "ticker": "2692.HK",
+        "name": "兆威机电",
+        "close": 36.8,
+        "change_pct": 10.31,
+        "vol_ratio": 3.14,
+        "close_pos": 71.0,
+        "metric_label": "偏離20MA +28.6%"
+      }
+    ],
     "reversals": [
       {
-        "ticker": "6727.HK",
-        "name": "星环科技",
-        "close": 19.88,
-        "change_pct": 8.1,
-        "vol_ratio": 1.37,
-        "close_pos": 79.0,
-        "metric_label": "前15日回調 -23.3%"
+        "ticker": "2225.HK",
+        "name": "今海医疗科技",
+        "close": 3.61,
+        "change_pct": 6.97,
+        "vol_ratio": 4.05,
+        "close_pos": 81.0,
+        "metric_label": "前15日回調 -17.3%"
       }
     ]
   },
   "insights": {
-    "ratio_5d_diff": -0.16,
+    "ratio_5d_diff": 1.01,
     "alerts": [],
-    "summary_text": "📊 港股通 Market Monitor (2026-12-15)\n狀態：🟡 震盪轉折（減倉並收緊止損）\n\n📌 當日廣度快照（活躍 500 / 總池 668 隻）\n• 單日升 4%+：🟢 8 隻 (1.6%)\n• 單日跌 4%+：🔴 2 隻 (0.4%)\n• 5 日動能比率：2.35 (▼0.16)\n• 25 日強/弱股：6 vs 39（淨差 -33）\n• 站上 40 日均線：39.6%\n\n📈 近 5 日廣度趨勢\nDate   +4%  -4%  Ratio  25D(+/-)\n--------------------------------\n12-09   11   26   0.69      4/51\n12-10   36    8   0.75      5/59\n12-11   34   20   1.99      9/41\n12-14   52    4   2.51     10/35\n12-15    8    2   2.35      6/39\n\n🚀 放量突破（共 0 隻）\n• 今日無符合條件標的\n\n🔄 超跌反轉（共 1 隻）\n• 6727.HK 星环科技｜$19.88 (+8.1%｜量比1.4x)"
+    "summary_text": "📊 港股通 Market Monitor (2026-12-16)\n狀態：🟡 震盪轉折（減倉並收緊止損）\n\n📌 當日廣度快照（活躍 478 / 總池 668 隻）\n• 單日升 4%+：🟢 10 隻 (2.1%)\n• 單日跌 4%+：🔴 4 隻 (0.8%)\n• 5 日動能比率：3.17 (▲1.01)\n• 25 日強/弱股：3 vs 41（淨差 -38）\n• 站上 40 日均線：37.2%\n\n📈 近 5 日廣度趨勢\nDate   +4%  -4%  Ratio  25D(+/-)\n--------------------------------\n12-10   36    8   0.75      5/59\n12-11   34   20   1.99      9/41\n12-14   52    4   2.51     10/35\n12-15   14   10   2.16      7/44\n12-16   10    4   3.17      3/41\n\n🚀 放量突破（共 1 隻）\n• 2692.HK 兆威机电｜$36.80 (+10.3%｜量比3.1x)\n\n🔄 超跌反轉（共 1 隻）\n• 2225.HK 今海医疗科技｜$3.61 (+7.0%｜量比4.0x)"
   }
 }
